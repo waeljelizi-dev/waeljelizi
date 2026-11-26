@@ -6,8 +6,8 @@
 ### Programming languages and skills:
   - Java , C programming, C++ , C#, PHP, Python, Javascript
     HTML5, CSS, AngularJS, Nodejs, JavaFx
-  - .NET framework, JEE, Springboot, Flask, Symfony, React js
-  - Android programming using java
+  - .NET framework, JEE, Flask, Laravel, React js
+  - Android programming using java, Flutter
   - SQL, MySQL, mongoDB
   - Merise, UML
      
